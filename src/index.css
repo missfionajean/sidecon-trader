@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+.trade-constructor {
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.resource-chooser {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.resource-item {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+}
+
+.resource-label {
+    display: flex;
+    font-weight: bold;
+    gap: 10px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.resource-incrementor {
+    display: flex;
+    gap: 5px;
+}
