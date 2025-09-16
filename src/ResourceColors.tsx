@@ -4,7 +4,7 @@ const resourceColors: Record<string, string> = {
 		"Industry": "#4f3e2fff",
 		"Small Wild": "#616b69ff",
 		"Information": "#282828",
-		"Biotech": "#3FA2D8",
+		"Biotech": "#3aa2e2ff",
 		"Electrical": "#FFF91E",
 		"Large Wild": "#616b69ff",
 		"Ultratech": "#b2752bff",
