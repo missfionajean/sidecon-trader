@@ -19,18 +19,18 @@ type ResourceCountTypes = {
 };
 
 type tradeTypes = {
-    tradePartner: string;
-    direction: string;
-    resources: object;
-    notes: string;
+	tradePartner: string;
+	direction: "Incoming" | "Outgoing";
+	resources: { [resource: string]: number };
+	notes: string;
 };
 
 function TradeLedger() {
 	// State to hold the list of trades
 	const [tradeList, setTradeList] = useState<tradeTypes[]>([]);
 
-    // State to hold new trade direction
-    const [direction, setDirection] = useState<string>("Incoming");
+	// State to hold new trade direction
+	const [direction, setDirection] = useState<"Incoming" | "Outgoing">("Incoming");
 
 	// State to hold resource counts
 	const [resourceCount, setResourceCount] = useState<ResourceCountTypes>({
